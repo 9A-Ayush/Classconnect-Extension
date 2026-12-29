@@ -8,8 +8,8 @@ ClassConnect is a Chrome extension that brings independent, real-time group chat
 ## 📥 Download ClassConnect
 
 <p align="center">
-  <a href="https://github.com/9A-Ayush/Classconnect-Share/releases/download/v0.1.0/ClassConnect-v0.1.0.zip">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD-CLASSCONNECT%20v0.1.0-1558C9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download ClassConnect">
+  <a href="https://github.com/9A-Ayush/Classconnect-Share/releases/download/v0.1.0/ClassConnect-v0.2.0.zip">
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD-CLASSCONNECT%20v0.2.0-1558C9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download ClassConnect">
   </a>
 </p>
 
